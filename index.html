@@ -1,0 +1,1813 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111021" />
+    <meta
+      name="description"
+      content="디자인과 코드, 브랜드와 사용자, 아이디어와 현실을 연결하는 웹퍼블리셔 조재상입니다."
+    />
+    <title>조재상 | Portfolio</title>
+    <link rel="icon" type="image/png" href="img/intro_logo.png" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script src="script/gsap.min.js" defer></script>
+
+    <script src="script/ScrollTrigger.min.js" defer></script>
+    <script src="script/custom.js" defer></script>
+    <script src="script/sky-stars.js" defer></script>
+    <script src="script/master-orbits.js" defer></script>
+    <script src="script/section-motion.js" defer></script>
+    <script src="script/back-to-top.js" defer></script>
+    <script src="script/smooth-scroll.js" defer></script>
+    <script src="script/contact-form.js" defer></script>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="siteHeader revealContent" aria-hidden="true" inert>
+      <div class="inner">
+        <a
+          href="#hero"
+          class="brand"
+          id="brandHome"
+          aria-label="JO JAESANG. 첫화면으로 돌아가기"
+          >JO JAESANG<span class="brandDot">.</span></a
+        >
+
+        <button
+          class="navToggle"
+          type="button"
+          aria-controls="headerNavPanel"
+          aria-expanded="false"
+          aria-label="전체 메뉴 열기"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="headerNavPanel" id="headerNavPanel">
+          <nav class="gnb" aria-label="메인 메뉴">
+            <a
+              class="navLink is-active"
+              href="#hero"
+              data-section-link="hero"
+              aria-current="location"
+              >INTRO</a
+            >
+            <a class="navLink" href="#about" data-section-link="about">ABOUT</a>
+            <a class="navLink" href="#skills" data-section-link="skills"
+              >SKILLS</a
+            >
+            <a class="navLink" href="#experience" data-section-link="experience"
+              >EXPERIENCE</a
+            >
+
+            <div class="worksNav">
+              <a
+                class="navLink worksLink"
+                href="#works"
+                data-section-link="works"
+                aria-haspopup="true"
+                aria-controls="worksSubmenu"
+                >WORKS</a
+              >
+              <button
+                type="button"
+                class="worksSubmenuToggle"
+                aria-controls="worksSubmenu"
+                aria-expanded="false"
+                aria-label="WORKS 하위 메뉴 열기"
+              >
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="m3.5 6 4.5 4.5L12.5 6" />
+                </svg>
+              </button>
+
+              <div
+                class="worksSubmenu"
+                id="worksSubmenu"
+                aria-label="WORKS 하위 항목"
+              >
+                <a href="#works-interactive">INTERACTIVE WEB PROJECTS</a>
+                <a href="#works-commerce">BRAND &amp; COMMERCE</a>
+                <a href="#works-team">TEAM PROJECT</a>
+              </div>
+            </div>
+
+            <a class="navLink" href="#contact" data-section-link="contact"
+              >CONTACT</a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section
+        id="hero"
+        data-state="loading"
+        aria-label="조재상 포트폴리오 인트로"
+      >
+        <div class="intro">
+          <div class="logoWrap" aria-hidden="true">
+            <div class="logoHalo"></div>
+            <svg class="logoScene" viewBox="0 0 500 500" focusable="false">
+              <defs>
+                <mask
+                  id="originalJ"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="500"
+                  height="500"
+                  style="mask-type: alpha"
+                >
+                  <image
+                    href="img/j-logo.webp"
+                    x="0"
+                    y="0"
+                    width="500"
+                    height="500"
+                  />
+                </mask>
+                <linearGradient id="logoFill" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#dce0e8" />
+                  <stop offset="0.5" stop-color="#adb3c6" />
+                  <stop offset="1" stop-color="#737b96" />
+                </linearGradient>
+
+                <linearGradient
+                  id="orbitGoldFront"
+                  x1="0%"
+                  y1="5%"
+                  x2="100%"
+                  y2="95%"
+                >
+                  <stop offset="0%" stop-color="#81796C" />
+                  <stop offset="11%" stop-color="#B5A48A" />
+                  <stop offset="20%" stop-color="#E7D8B7" />
+                  <stop offset="28%" stop-color="#F9F3E5" />
+                  <stop offset="34%" stop-color="#D1BC92" />
+                  <stop offset="49%" stop-color="#A49375" />
+                  <stop offset="59%" stop-color="#E7D8B7" />
+                  <stop offset="65%" stop-color="#F9F3E5" />
+                  <stop offset="72%" stop-color="#B5A48A" />
+                  <stop offset="88%" stop-color="#E7D8B7" />
+                  <stop offset="100%" stop-color="#81796C" />
+                </linearGradient>
+
+                <linearGradient
+                  id="orbitGoldBack"
+                  x1="0%"
+                  y1="5%"
+                  x2="100%"
+                  y2="95%"
+                >
+                  <stop offset="0%" stop-color="#81796C" />
+                  <stop offset="20%" stop-color="#A49375" />
+                  <stop offset="37%" stop-color="#D1BC92" />
+                  <stop offset="56%" stop-color="#918575" />
+                  <stop offset="75%" stop-color="#C4B497" />
+                  <stop offset="100%" stop-color="#81796C" />
+                </linearGradient>
+                <linearGradient
+                  id="orbitGoldEdge"
+                  x1="0%"
+                  y1="10%"
+                  x2="100%"
+                  y2="90%"
+                >
+                  <stop offset="0%" stop-color="#A49375" />
+                  <stop offset="22%" stop-color="#D1BC92" />
+                  <stop offset="32%" stop-color="#F9F3E5" />
+                  <stop offset="48%" stop-color="#B5A48A" />
+                  <stop offset="67%" stop-color="#E7D8B7" />
+                  <stop offset="85%" stop-color="#C4B497" />
+                  <stop offset="100%" stop-color="#918575" />
+                </linearGradient>
+                <g id="logoShape">
+                  <rect
+                    width="500"
+                    height="500"
+                    fill="url(#logoFill)"
+                    mask="url(#originalJ)"
+                  />
+                </g>
+              </defs>
+
+              <g class="idleOuterOrbit" opacity="0" aria-hidden="true">
+                <path
+                  class="idleOuterOrbitPath"
+                  fill="none"
+                  stroke="url(#orbitGoldEdge)"
+                  stroke-width="1.2"
+                  stroke-opacity="0.52"
+                />
+              </g>
+
+              <g class="orbitBack" opacity="0">
+                <path
+                  class="orbitBand"
+                  fill="none"
+                  stroke="url(#orbitGoldBack)"
+                  stroke-width="11"
+                  stroke-opacity="0.74"
+                />
+                <path
+                  class="orbitEdge"
+                  fill="none"
+                  stroke="url(#orbitGoldEdge)"
+                  stroke-width="1.6"
+                  stroke-opacity="0.76"
+                />
+              </g>
+
+              <g class="logoAssembly">
+                <g class="logoLayer logoLayer3" opacity="0">
+                  <image
+                    href="img/intro_logo_bg3.png"
+                    x="0"
+                    y="0"
+                    width="500"
+                    height="500"
+                  />
+                </g>
+                <g class="logoLayer logoLayer2" opacity="0">
+                  <image
+                    href="img/intro_logo_bg2.png"
+                    x="0"
+                    y="0"
+                    width="500"
+                    height="500"
+                  />
+                </g>
+
+                <g class="pieces"></g>
+                <use class="finishedLogo" href="#logoShape" opacity="0" />
+
+                <image
+                  class="originalLogo"
+                  href="img/intro_logo.png"
+                  x="0"
+                  y="0"
+                  width="500"
+                  height="500"
+                  opacity="0"
+                />
+              </g>
+
+              <g class="orbitFront" opacity="0">
+                <path
+                  class="orbitBand"
+                  fill="none"
+                  stroke="url(#orbitGoldFront)"
+                  stroke-width="11"
+                  stroke-opacity="0.96"
+                />
+                <path
+                  class="orbitEdge"
+                  fill="none"
+                  stroke="url(#orbitGoldEdge)"
+                  stroke-width="1.6"
+                  stroke-opacity="0.96"
+                />
+              </g>
+            </svg>
+          </div>
+
+          <button class="startCue" type="button" aria-label="인트로 시작">
+            <span class="mouseIcon" aria-hidden="true"><span></span></span>
+            <span class="tapIcon" aria-hidden="true">
+              <svg viewBox="0 0 48 58" fill="none">
+                <circle class="tapRipple" cx="23" cy="15" r="11" />
+                <path
+                  d="M18 34V16a5 5 0 0 1 10 0v14l3-1a4 4 0 0 1 5 3l1 1a4 4 0 0 1 6 4v6c0 8-6 13-14 13-5 0-9-2-12-6L9 40a4 4 0 0 1 6-5l3 3"
+                />
+              </svg>
+            </span>
+            <span class="cueLabel cueDesktop">SCROLL DOWN</span>
+            <span class="cueLabel cueTouch">TAP TO CONNECT</span>
+            <span class="cueArrow" aria-hidden="true">↓</span>
+          </button>
+
+          <div class="inner">
+            <div class="contentWrap revealContent" aria-hidden="true" inert>
+              <h1 class="title" id="introTitle" tabindex="-1">
+                <span class="sr-only"
+                  >I Connect. Design &amp; Code, Ideas &amp; Reality, Brand
+                  &amp; User.</span
+                >
+                <span class="titleTop" aria-hidden="true">I Connect</span>
+                <span class="carousel" aria-hidden="true">
+                  <span class="phrase is-active"
+                    >Design <em>&amp;</em> Code<span class="period"
+                      >.</span
+                    ></span
+                  >
+                  <span class="phrase"
+                    >Ideas <em>&amp;</em> Reality<span class="period"
+                      >.</span
+                    ></span
+                  >
+                  <span class="phrase"
+                    >Brand <em>&amp;</em> User<span class="period"
+                      >.</span
+                    ></span
+                  >
+                </span>
+              </h1>
+              <div class="carouselControls">
+                <div class="phraseProgress" aria-hidden="true">
+                  <span class="is-active"></span><span></span><span></span>
+                </div>
+              </div>
+              <p class="description">
+                디자인과 코드, 브랜드와 사용자,<br class="desktopBreak" />
+                아이디어와 현실을 연결하는<br />
+                웹퍼블리셔, <strong>조재상</strong>입니다.
+              </p>
+            </div>
+
+            <div class="introBottom revealContent" aria-hidden="true" inert>
+              <span class="signature"
+                >EVERY CONNECTION BEGINS WITH A LITTLE CURIOSITY.</span
+              >
+            </div>
+          </div>
+          <p class="sr-only" role="status" id="introStatus"></p>
+          <noscript
+            ><p class="noScript">
+              인트로를 보려면 JavaScript를 켜 주세요. 디자인과 코드, 브랜드와
+              사용자, 아이디어와 현실을 연결하는 웹퍼블리셔 조재상입니다.
+            </p></noscript
+          >
+        </div>
+      </section>
+
+      <div class="skyOrbitMaster" aria-hidden="true">
+        <svg
+          id="skyOrbitMasterSvg"
+          xmlns="http://www.w3.org/2000/svg"
+          focusable="false"
+        ></svg>
+      </div>
+
+      <!-- ABOUT -->
+      <section aria-labelledby="aboutTitle" class="aboutSection" id="about">
+        <div class="inner">
+          <div class="sectionTitle">
+            <h2 id="aboutTitle">About me</h2>
+          </div>
+          <div class="content aboutLayout">
+            <div class="aboutVisual">
+              <div class="aboutPortraitScene">
+                <div aria-hidden="true" class="aboutPlanetHalo"></div>
+                <div aria-hidden="true" class="aboutOrbit"></div>
+                <div aria-hidden="true" class="aboutPortraitCircle"></div>
+                <img
+                  alt="회색 재킷을 입고 앉아 있는 조재상 프로필 사진"
+                  class="aboutPortrait"
+                  decoding="async"
+                  height="743"
+                  loading="lazy"
+                  src="img/profile-portrait.png"
+                  width="610"
+                />
+              </div>
+              <div
+                aria-labelledby="aboutProfileHeading"
+                class="aboutProfile glassOrbitCard"
+              >
+                <svg
+                  class="glassCardOrbit glassCardOrbit--top"
+                  viewBox="0 0 300 180"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"
+                  />
+                  <circle class="cardOrbitDot" cx="85" cy="64" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"
+                  />
+                </svg>
+                <svg
+                  class="glassCardOrbit glassCardOrbit--bottom"
+                  viewBox="0 0 320 230"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"
+                  />
+                  <circle class="cardOrbitDot" cx="237" cy="139" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M 58 251 C 132 183 212 131 354 83"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M 7 248 C 99 151 221 98 355 41"
+                  />
+                </svg>
+                <div class="aboutProfileTitle">
+                  <h4 id="aboutProfileHeading">PROFILE</h4>
+                  <span aria-hidden="true"> </span>
+                </div>
+                <dl class="aboutProfileInfo">
+                  <div class="aboutProfileItem">
+                    <dt>
+                      <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <circle cx="12" cy="7" r="3.7"></circle>
+                        <path d="M4.3 20v-2.1a7.7 7.7 0 0 1 15.4 0V20"></path>
+                      </svg>
+                      <span> 이름 </span>
+                    </dt>
+                    <dd>조재상</dd>
+                  </div>
+                  <div class="aboutProfileItem">
+                    <dt>
+                      <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path
+                          d="M7.2 3.4 4.3 5a2 2 0 0 0-.9 2.2 20.3 20.3 0 0 0 13.4 13.4 2 2 0 0 0 2.2-.9l1.6-2.9-5-3.2-2.3 2.3a15 15 0 0 1-5.2-5.2l2.3-2.3-3.2-5Z"
+                        ></path>
+                      </svg>
+                      <span> 연락처 </span>
+                    </dt>
+
+                    <dd>010-9973-9500</dd>
+                  </div>
+                  <div class="aboutProfileItem">
+                    <dt>
+                      <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <rect
+                          height="13.4"
+                          rx="2"
+                          width="18.4"
+                          x="2.8"
+                          y="5.3"
+                        ></rect>
+                        <path d="m3.8 7.3 8.2 6.2 8.2-6.2"></path>
+                      </svg>
+                      <span> 이메일 </span>
+                    </dt>
+
+                    <dd>hith1989@gmail.com</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+            <div class="aboutContent">
+              <div class="aboutLead">
+                <h3>목적을 이해하고, 화면으로 답합니다.</h3>
+                <p>기획부터 디자인, 구현까지.</p>
+              </div>
+              <div aria-hidden="true" class="aboutRule"></div>
+              <div class="aboutDescription">
+                <p>
+                  온라인 MD로 일하며 상품 기획, 시장 분석, 판매 전략, 상세페이지
+                  기획 등 다양한 이커머스 실무를 경험했습니다. 그 과정에서 좋은
+                  디자인은 단순히 시각적으로 아름다운 것을 넘어, 상품의 특성과
+                  사용자의 요구를 이해하고 목적에 맞게 정보를 전달해야 한다는
+                  것을 배웠습니다.
+                </p>
+                <p>
+                  이제는 그 경험을 웹디자인과 퍼블리싱으로 확장하고 있습니다.
+                  디자인의 의도를 코드로 구현하고, 사용자와 비즈니스 모두에게
+                  의미 있는 웹 경험을 만드는 것을 목표로 합니다.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section aria-labelledby="skillsTitle" class="skillsSection" id="skills">
+        <div class="inner">
+          <div class="sectionTitle">
+            <h2 id="skillsTitle">SKILLS</h2>
+          </div>
+          <div class="content skillsContent">
+            <div class="skillsOverview">
+              <div class="skillsCapabilities" aria-label="실무 역량">
+                <ul class="skillsCapabilityList">
+                  <li>인터랙션 중심의 웹 퍼블리싱</li>
+                  <li>
+                    GSAP · ScrollTrigger 기반의 스크롤 인터랙션과 모션 UI 구현
+                  </li>
+                  <li>
+                    시맨틱 마크업과 반응형 레이아웃을 기반으로 사용자 경험을
+                    고려한 퍼블리싱 작업
+                  </li>
+                  <li>
+                    제품 상세페이지 · 브랜드 프로모션 중심의 커머스 퍼블리싱
+                    작업
+                  </li>
+                </ul>
+              </div>
+              <article
+                class="skillsTools glassOrbitCard"
+                aria-labelledby="toolsHeading"
+              >
+                <svg
+                  class="glassCardOrbit glassCardOrbit--top"
+                  viewBox="0 0 300 180"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"
+                  />
+                  <circle class="cardOrbitDot" cx="85" cy="64" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"
+                  />
+                </svg>
+                <svg
+                  class="glassCardOrbit glassCardOrbit--bottom"
+                  viewBox="0 0 320 230"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"
+                  />
+                  <circle class="cardOrbitDot" cx="237" cy="139" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M 58 251 C 132 183 212 131 354 83"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M 7 248 C 99 151 221 98 355 41"
+                  />
+                </svg>
+                <div class="skillsBlockHeading">
+                  <h3 id="toolsHeading">TOOLS</h3>
+                  <span aria-hidden="true"></span>
+                </div>
+                <div class="toolsCategory">
+                  <h4>DESIGN</h4>
+                  <ul class="toolsIconGrid">
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >Ps</span
+                        ><img
+                          src="img/skill_icon_ps.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>Photoshop</span>
+                    </li>
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >Ai</span
+                        ><img
+                          src="img/skill_icon_ai.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>Illustrator</span>
+                    </li>
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >Fg</span
+                        ><img
+                          src="img/skill_icon_figma.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>Figma</span>
+                    </li>
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >Pr</span
+                        ><img
+                          src="img/skill_icon_pr.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>Premiere Pro</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="toolsCategory">
+                  <h4>PUBLISHING</h4>
+                  <ul class="toolsIconGrid">
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >H5</span
+                        ><img
+                          src="img/skill_icon_html.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>HTML</span>
+                    </li>
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >C3</span
+                        ><img
+                          src="img/skill_icon_css.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>CSS</span>
+                    </li>
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >JS</span
+                        ><img
+                          src="img/skill_icon_js.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>JavaScript</span>
+                    </li>
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >jQ</span
+                        ><img
+                          src="img/skill_icon_jq.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>jQuery</span>
+                    </li>
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >Gs</span
+                        ><img
+                          src="img/skill_icon_gsap.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>GSAP</span>
+                    </li>
+
+                    <li class="toolsIconItem">
+                      <span class="toolsIcon"
+                        ><span class="toolsIconFallback" aria-hidden="true"
+                          >GH</span
+                        ><img
+                          src="img/skill_icon_github.png"
+                          alt=""
+                          loading="lazy"
+                          onload="this.previousElementSibling.hidden = true"
+                          onerror="this.hidden = true" /></span
+                      ><span>GitHub</span>
+                    </li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+            <div class="skillsWorkflow" aria-labelledby="workflowHeading">
+              <div class="skillsBlockHeading">
+                <h3 id="workflowHeading">WORKFLOW</h3>
+                <span aria-hidden="true"></span>
+              </div>
+              <ol class="workflowList">
+                <li>
+                  <span class="workflowNum" aria-hidden="true">01</span>
+                  <div>
+                    <h4>PLANNING</h4>
+                    <p>목적과 타깃을 이해하고 방향을 설계합니다.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="workflowNum" aria-hidden="true">02</span>
+                  <div>
+                    <h4>DESIGN</h4>
+                    <p>정보를 전달력 있는 화면으로 표현합니다.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="workflowNum" aria-hidden="true">03</span>
+                  <div>
+                    <h4>PUBLISHING</h4>
+                    <p>디자인의 의도를 코드로 구현합니다.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section
+        aria-labelledby="experienceTitle"
+        class="experienceSection"
+        id="experience"
+      >
+        <div class="inner">
+          <div class="sectionTitle">
+            <h2 id="experienceTitle">EXPERIENCE</h2>
+          </div>
+          <div class="content experienceLayout">
+            <div class="careerColumn" aria-labelledby="careerHeading">
+              <h3 class="experienceBlockTitle" id="careerHeading">CAREER</h3>
+              <div class="careerTimeline" data-career-timeline>
+                <div class="careerTimelineTrack" aria-hidden="true">
+                  <span class="careerTimelineBase"></span>
+                  <span class="careerTimelineFill"></span>
+                </div>
+
+                <ol class="careerList">
+                  <li class="careerItem">
+                    <span class="careerNode" aria-hidden="true"></span>
+                    <div class="careerItemText">
+                      <span class="careerPeriod">2021.08 ~</span>
+                      <h4>(주)오피온 창업</h4>
+                      <p class="careerRole">
+                        상품 기획 · 웹디자인 · 프로모션 진행
+                      </p>
+                      <p class="careerDescription">
+                        시장 조사와 상품 기획, 가격 및 판매 전략 수립, 프로모션
+                        운영과 매출 분석,상세페이지 제작 및 배너 제작 등의
+                        업무를 수행했습니다.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="careerItem">
+                    <span class="careerNode" aria-hidden="true"></span>
+                    <div class="careerItemText">
+                      <span class="careerPeriod">2019.11 ~ 2021.08</span>
+                      <h4>(주)CTR MD파트장</h4>
+                      <p class="careerRole">
+                        상품 기획 · 프로모션 진행 · 판매채널 운영
+                      </p>
+                      <p class="careerDescription">
+                        (주)CTR의 자사브랜드 자몽나라의 판매채널 운영, 광고 기획
+                        및 관리, 상품 기획 등의 실무를 담당했습니다.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="careerItem">
+                    <span class="careerNode" aria-hidden="true"></span>
+                    <div class="careerItemText">
+                      <span class="careerPeriod">2018.02 ~ 2019.11</span>
+                      <h4>(주)콜럼버스코리아 MD팀장</h4>
+                      <p class="careerRole">
+                        상품 기획 · 프로모션 진행 · 판매채널 운영
+                      </p>
+                      <p class="careerDescription">
+                        캠핑 전문 브랜드 콜럼버스코리아의 상품기획, 판매채널
+                        운영 등의 실무를 담당했습니다.
+                      </p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </div>
+            <div class="experienceSide">
+              <article
+                class="experienceCard educationCard glassOrbitCard"
+                aria-labelledby="educationHeading"
+              >
+                <svg
+                  class="glassCardOrbit glassCardOrbit--top"
+                  viewBox="0 0 300 180"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"
+                  />
+                  <circle class="cardOrbitDot" cx="85" cy="64" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"
+                  />
+                </svg>
+                <svg
+                  class="glassCardOrbit glassCardOrbit--bottom"
+                  viewBox="0 0 320 230"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"
+                  />
+                  <circle class="cardOrbitDot" cx="237" cy="139" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M 58 251 C 132 183 212 131 354 83"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M 7 248 C 99 151 221 98 355 41"
+                  />
+                </svg>
+                <div class="experienceCardHeader">
+                  <h3 class="experienceBlockTitle" id="educationHeading">
+                    EDUCATION
+                  </h3>
+                  <span class="experienceCardAccent" aria-hidden="true"></span>
+                </div>
+                <ul class="experienceInfoList">
+                  <li>
+                    <span class="experienceMeta">2025.12</span>
+                    <h4>MBC아카데미 수료</h4>
+                    <p>
+                      [생성형 AI를 활용한 영상 웹퍼블리셔&프론트엔드(React)
+                      개발자 양성] 과정 수료. <br />HTML · CSS · JavaScript,
+                      GSAP, Figma 및 디자인 툴을 중심으로 학습했습니다.
+                    </p>
+                  </li>
+                  <li class="is-secondary">
+                    <span class="experienceMeta">2017.02</span>
+                    <h4>서울디지털대학교 실용음악과 졸업</h4>
+                  </li>
+                  <li class="is-secondary">
+                    <span class="experienceMeta">2015.02</span>
+                    <h4>인천재능대 실용음악과 졸업</h4>
+                  </li>
+                  <li class="is-secondary">
+                    <span class="experienceMeta">2007.02</span>
+                    <h4>부산 광명고등학교 졸업</h4>
+                  </li>
+                </ul>
+              </article>
+              <article
+                class="experienceCard licenceCard glassOrbitCard"
+                aria-labelledby="licenceHeading"
+              >
+                <svg
+                  class="glassCardOrbit glassCardOrbit--top"
+                  viewBox="0 0 300 180"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"
+                  />
+                  <circle class="cardOrbitDot" cx="85" cy="64" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"
+                  />
+                </svg>
+                <svg
+                  class="glassCardOrbit glassCardOrbit--bottom"
+                  viewBox="0 0 320 230"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    class="cardOrbitEmphasis"
+                    d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"
+                  />
+                  <circle class="cardOrbitDot" cx="237" cy="139" r="2.5" />
+                  <path
+                    class="cardOrbitFine"
+                    d="M 58 251 C 132 183 212 131 354 83"
+                  />
+                  <path
+                    class="cardOrbitDotted"
+                    d="M 7 248 C 99 151 221 98 355 41"
+                  />
+                </svg>
+                <div class="experienceCardHeader">
+                  <h3 class="experienceBlockTitle" id="licenceHeading">
+                    LICENCE
+                  </h3>
+                  <span class="experienceCardAccent" aria-hidden="true"></span>
+                </div>
+
+                <ul class="experienceInfoList experienceLicenceList">
+                  <li class="is-secondary">
+                    <span>웹디자인개발기능사</span><time>2025.12</time>
+                  </li>
+                  <li class="is-secondary">
+                    <span>GTQ Photoshop 1급</span><time>2025.06</time>
+                  </li>
+                  <li class="is-secondary">
+                    <span>전산응용기계제도기능사</span><time>2024.07</time>
+                  </li>
+                  <li class="is-secondary">
+                    <span>워드프로세스 1급</span><time>2018.01</time>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORKS -->
+      <section
+        aria-labelledby="worksTitle"
+        class="sectionStage worksSection"
+        id="works"
+      >
+        <div class="worksRevealStage">
+          <div class="worksRevealBlack" aria-hidden="true"></div>
+
+          <div class="worksEclipse" aria-hidden="true">
+            <svg
+              class="worksEclipseSvg"
+              viewBox="0 0 360 360"
+              role="presentation"
+              focusable="false"
+            >
+              <ellipse
+                class="worksEclipseRing worksEclipseRing--a"
+                cx="180"
+                cy="180"
+                rx="163"
+                ry="62"
+              />
+              <ellipse
+                class="worksEclipseRing worksEclipseRing--b"
+                cx="180"
+                cy="180"
+                rx="149"
+                ry="85"
+              />
+              <circle class="worksEclipseDot" cx="325" cy="111" r="3" />
+            </svg>
+          </div>
+          <div class="inner worksGallery">
+            <div class="sectionTitle">
+              <h2 id="worksTitle">WORKS</h2>
+            </div>
+          </div>
+        </div>
+        <div class="inner worksChapters">
+          <!-- WORKS / INTERACTIVE -->
+          <section
+            class="worksChapter worksChapter--web"
+            id="works-interactive"
+            aria-labelledby="works-interactive-title"
+          >
+            <div class="worksChapterHeading">
+              <span class="worksChapterNumber" aria-hidden="true"
+                >01<svg
+                  class="worksNumberTrace"
+                  viewBox="0 -170 1206 950"
+                  preserveAspectRatio="xMinYMid meet"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0 701) scale(1 -1)">
+                    <path
+                      class="worksNumberStroke"
+                      transform="translate(0 0)"
+                      d="M42 284Q42 381 65.5 458.5Q89 536 133.5 590.0Q178 644 242.5 672.5Q307 701 390 701Q471 701 535.5 672.5Q600 644 645.0 590.0Q690 536 714.0 458.5Q738 381 738 284Q738 186 715.5 108.5Q693 31 648.5 -23.0Q604 -77 539.0 -106.0Q474 -135 390 -135Q307 -135 242.5 -106.0Q178 -77 133.5 -23.0Q89 31 65.5 108.5Q42 186 42 284ZM250 284Q250 217 261.5 170.0Q273 123 292.5 93.5Q312 64 337.0 50.5Q362 37 390 37Q419 37 444.5 50.5Q470 64 489.5 93.5Q509 123 520.0 170.0Q531 217 531 284Q531 350 520.0 397.0Q509 444 489.5 473.0Q470 502 444.5 515.5Q419 529 390 529Q362 529 337.0 515.5Q312 502 292.5 473.0Q273 444 261.5 397.0Q250 350 250 284Z"
+                    />
+                    <path
+                      class="worksNumberStroke"
+                      transform="translate(788 0)"
+                      d="M20 682H348V-115H140V510H20Z"
+                    />
+                  </g></svg
+              ></span>
+              <div class="worksChapterIdentity">
+                <h3 id="works-interactive-title">INTERACTIVE WEB PROJECTS</h3>
+                <p>
+                  웹 퍼블리싱과 JavaScript, 인터랙션으로 완성한 개인
+                  프로젝트입니다.
+                </p>
+              </div>
+            </div>
+            <div class="worksProjectsGrid">
+              <article class="worksProject" id="work-numbergame">
+                <div class="worksProjectMedia">
+                  <a
+                    class="worksProjectVisual"
+                    href="https://hithrucci.github.io/numberGame/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="NumberGame 사이트 새 창으로 열기"
+                    ><img
+                      src="img/works/numberGame.png"
+                      alt="NumberGame 프로젝트 대표 화면"
+                      width="1105"
+                      height="668"
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="worksVisualArrow" aria-hidden="true"
+                      >↗</span
+                    ></a
+                  >
+                </div>
+                <div class="worksProjectCopy">
+                  <div class="worksProjectEyebrow">
+                    <span>01 - 01</span><span>UP/DOWN 숫자 추리 게임</span>
+                  </div>
+                  <h4>NumberGame</h4>
+                  <p class="worksProjectSummary">
+                    1~100 사이의 숫자를 추리하는 레트로 스타일 게임. 입력
+                    이벤트와 상태 변화, 피드백 애니메이션을 구현했습니다.
+                  </p>
+                  <ul class="worksProjectTags" aria-label="사용 기술 및 도구">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>GSAP</li>
+                  </ul>
+                  <details class="worksProjectDetails">
+                    <summary>
+                      PROJECT DETAILS <span aria-hidden="true">+</span>
+                    </summary>
+                    <p>
+                      사용자가 1~100 사이의 숫자를 추리하고 UP/DOWN 힌트로 정답
+                      범위를 좁혀가는 레트로 스타일의 인터랙티브 게임입니다.
+                      단순한 난이도 기반의 미니 게임이지만, 입력 이벤트 처리,
+                      상태 변화에 따른 UI 업데이트, 정답 로직 및 예외 처리 흐름
+                      등을 명확히 구조화하여 구현했습니다. 사용자의 액션에 즉각
+                      반응하는 애니메이션·효과를 통해 직관적인 피드백을
+                      제공하며, 제한된 목숨(Life) 시스템과 재시도 기능으로 게임
+                      흐름을 자연스럽게 연결했습니다. JavaScript로 DOM 조작,
+                      조건문 기반 게임 로직, 랜덤 값 생성, 이벤트 바인딩 등
+                      기본적인 프론트엔드 스킬을 실제 인터랙티브 콘텐츠에 적용한
+                      프로젝트입니다.
+                    </p>
+                  </details>
+                  <div class="worksProjectActions">
+                    <a
+                      class="worksAction"
+                      href="https://hithrucci.github.io/numberGame/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >VIEW PROJECT <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article class="worksProject" id="work-weathersphere">
+                <div class="worksProjectMedia">
+                  <a
+                    class="worksProjectVisual"
+                    href="https://hithrucci.github.io/weather/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WeatherSphere 사이트 새 창으로 열기"
+                    ><img
+                      src="img/works/weatherSphere.png"
+                      alt="WeatherSphere 프로젝트 대표 화면"
+                      width="1920"
+                      height="919"
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="worksVisualArrow" aria-hidden="true"
+                      >↗</span
+                    ></a
+                  >
+                </div>
+                <div class="worksProjectCopy">
+                  <div class="worksProjectEyebrow">
+                    <span>01 - 02</span
+                    ><span>실시간 날씨 정보 인터랙티브 페이지</span>
+                  </div>
+                  <h4>WeatherSphere</h4>
+                  <p class="worksProjectSummary">
+                    OpenWeather API로 기상 정보를 불러오고, 시간대에 따른 테마와
+                    날씨 차트·도시 검색을 구현했습니다.
+                  </p>
+                  <ul class="worksProjectTags" aria-label="사용 기술 및 도구">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>GSAP</li>
+                    <li>OpenWeather API</li>
+                  </ul>
+                  <details class="worksProjectDetails">
+                    <summary>
+                      PROJECT DETAILS <span aria-hidden="true">+</span>
+                    </summary>
+                    <p>
+                      현재 위치 기반의 실시간 날씨 데이터를 시각적으로 전달하는
+                      인터랙티브 페이지입니다. OpenWeather API를 활용해 현재
+                      기온, 최저·최고 기온, 풍속, 습도 등 핵심 정보를 받아오며,
+                      시간대별 날씨는 차트로 시각화하여 보다 직관적으로 확인할
+                      수 있도록 구성했습니다. 페이지는 현재 시각에 따라 자동으로
+                      낮/밤 테마가 전환되며, 각 날씨 상태에 대응하는 커스텀
+                      아이콘과 부드러운 애니메이션을 적용하여 사용자 경험을
+                      강화했습니다. 도시 검색 기능을 통해 다양한 지역의 기상
+                      정보를 동적으로 제공하며, API 요청·데이터 파싱·에러
+                      처리·DOM 렌더링 등 프론트엔드의 주요 흐름을 직접 설계한
+                      프로젝트입니다.
+                    </p>
+                  </details>
+                  <div class="worksProjectActions">
+                    <a
+                      class="worksAction"
+                      href="https://hithrucci.github.io/weather/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >VIEW PROJECT <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article class="worksProject" id="work-todolist">
+                <div class="worksProjectMedia">
+                  <a
+                    class="worksProjectVisual"
+                    href="https://hithrucci.github.io/todoList/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="To-Do-List 사이트 새 창으로 열기"
+                    ><img
+                      src="img/works/todolist.png"
+                      alt="To-Do-List 프로젝트 대표 화면"
+                      width="1920"
+                      height="920"
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="worksVisualArrow" aria-hidden="true"
+                      >↗</span
+                    ></a
+                  >
+                </div>
+                <div class="worksProjectCopy">
+                  <div class="worksProjectEyebrow">
+                    <span>01 - 03</span><span>LocalStorage 기반 일정 관리</span>
+                  </div>
+                  <h4>To-Do-List</h4>
+                  <p class="worksProjectSummary">
+                    작업의 추가·삭제·완료와 카테고리 분류, LocalStorage 저장
+                    기능을 담은 할 일 관리 페이지입니다.
+                  </p>
+                  <ul class="worksProjectTags" aria-label="사용 기술 및 도구">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>GSAP</li>
+                  </ul>
+                  <details class="worksProjectDetails">
+                    <summary>
+                      PROJECT DETAILS <span aria-hidden="true">+</span>
+                    </summary>
+                    <p>
+                      사용자가 해야 할 작업을 직관적으로 관리할 수 있도록 설계한
+                      인터랙티브 투두리스트 페이지입니다. 작업추가·삭제·완료
+                      처리 등 기본 기능을 중심으로, UI 상태 변화가 즉시
+                      반영되도록 DOM 업데이트 흐름을 구성했으며, 카테고리 분류
+                      및 정렬 기능을 통해 다양한 작업을 효율적으로 관리할 수
+                      있도록 만들었습니다. 브라우저의 LocalStorage를 활용해
+                      새로고침 이후에도 데이터가 유지되며, 체크·전환·삭제 같은
+                      동작에는 부드러운 애니메이션을 적용해 사용자 경험을
+                      강화했습니다. 간결한 디자인 위에 커스텀 아이콘과 미묘한
+                      인터랙션을 배치해 기능성과 사용성을 높였으며, 이벤트
+                      처리·상태 관리·데이터 보존 등 프론트엔드 기본기를 다지기
+                      위한 학습형 프로젝트입니다.
+                    </p>
+                  </details>
+                  <div class="worksProjectActions">
+                    <a
+                      class="worksAction"
+                      href="https://hithrucci.github.io/todoList/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >VIEW PROJECT <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+          <!-- WORKS / COMMERCE -->
+          <section
+            class="worksChapter worksChapter--brand"
+            id="works-commerce"
+            aria-labelledby="works-commerce-title"
+          >
+            <div class="worksChapterHeading">
+              <span class="worksChapterNumber" aria-hidden="true"
+                >02<svg
+                  class="worksNumberTrace"
+                  viewBox="0 -170 1517 950"
+                  preserveAspectRatio="xMinYMid meet"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0 701) scale(1 -1)">
+                    <path
+                      class="worksNumberStroke"
+                      transform="translate(0 0)"
+                      d="M42 284Q42 381 65.5 458.5Q89 536 133.5 590.0Q178 644 242.5 672.5Q307 701 390 701Q471 701 535.5 672.5Q600 644 645.0 590.0Q690 536 714.0 458.5Q738 381 738 284Q738 186 715.5 108.5Q693 31 648.5 -23.0Q604 -77 539.0 -106.0Q474 -135 390 -135Q307 -135 242.5 -106.0Q178 -77 133.5 -23.0Q89 31 65.5 108.5Q42 186 42 284ZM250 284Q250 217 261.5 170.0Q273 123 292.5 93.5Q312 64 337.0 50.5Q362 37 390 37Q419 37 444.5 50.5Q470 64 489.5 93.5Q509 123 520.0 170.0Q531 217 531 284Q531 350 520.0 397.0Q509 444 489.5 473.0Q470 502 444.5 515.5Q419 529 390 529Q362 529 337.0 515.5Q312 502 292.5 473.0Q273 444 261.5 397.0Q250 350 250 284Z"
+                    />
+                    <path
+                      class="worksNumberStroke"
+                      transform="translate(788 0)"
+                      d="M306 218Q374 272 411.5 326.5Q449 381 449 429Q449 445 444.5 462.5Q440 480 429.5 494.5Q419 509 401.0 518.0Q383 527 356 527Q245 527 196 394L37 477Q53 531 85.0 573.0Q117 615 160.5 643.5Q204 672 257.5 686.0Q311 700 370 699Q432 698 485.5 678.0Q539 658 578.0 622.0Q617 586 639.0 535.5Q661 485 659 424Q657 380 641.5 340.5Q626 301 601.0 264.5Q576 228 543.0 194.5Q510 161 473 131L381 56H690V-115H59V19Z"
+                    />
+                  </g></svg
+              ></span>
+              <div class="worksChapterIdentity">
+                <h3 id="works-commerce-title">BRAND & COMMERCE</h3>
+                <p>
+                  브랜드와 고객의 관점에서 기획하고 디자인한 커머스
+                  프로젝트입니다.
+                </p>
+              </div>
+            </div>
+            <div class="worksProjectsGrid">
+              <article class="worksProject" id="work-quickxelpad">
+                <div class="worksProjectMedia">
+                  <a
+                    class="worksProjectVisual"
+                    href="OFQX-P01.html"
+                    data-works-view-mirror
+                    aria-label="Quixcelpad PRO 프로젝트 열기"
+                    ><img
+                      src="img/works/p1product_1.png"
+                      alt="Quixcelpad PRO 프로젝트 대표 화면"
+                      width="1697"
+                      height="927"
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="worksVisualArrow" aria-hidden="true"
+                      >↗</span
+                    ></a
+                  >
+                </div>
+                <div class="worksProjectCopy">
+                  <div class="worksProjectEyebrow">
+                    <span>02 - 01</span
+                    ><span>제품 기획 · 상세페이지 디자인</span>
+                  </div>
+                  <h4>Quixcelpad PRO</h4>
+                  <p class="worksProjectSummary">
+                    단축키 마우스패드와 15W 무선충전을 결합한 자체 제품의
+                    기획서·스토리보드·상세페이지 제작.
+                  </p>
+                  <ul class="worksProjectTags" aria-label="사용 기술 및 도구">
+                    <li>Photoshop</li>
+                    <li>Illustrator</li>
+                    <li>Figma</li>
+                  </ul>
+                  <details class="worksProjectDetails">
+                    <summary>
+                      PROJECT DETAILS <span aria-hidden="true">+</span>
+                    </summary>
+                    <p>
+                      OFION의 자체 브랜드 제품인 퀵셀패드 PRO의 상세페이지를
+                      기획·디자인한 프로젝트입니다. 제품 및 시장 분석을 바탕으로
+                      상품 기획서와 스토리보드를 제작하고, 단축키 마우스패드와
+                      15W 고속 무선충전 기능을 결합한 제품의 가치를 효과적으로
+                      전달하는 상세페이지 디자인을 완성했습니다.
+                    </p>
+                  </details>
+                  <div class="worksProjectActions">
+                    <a
+                      class="worksAction"
+                      href="OFQX-P01.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >VIEW PROJECT <span aria-hidden="true">↗</span></a
+                    ><a
+                      class="worksAction worksAction--quiet"
+                      href="product_planning.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PLANNING <span aria-hidden="true">↗</span></a
+                    ><a
+                      class="worksAction worksAction--quiet"
+                      href="story_board.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >STORYBOARD <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article class="worksProject" id="work-peachbeach">
+                <div class="worksProjectMedia">
+                  <a
+                    class="worksProjectVisual"
+                    href="https://hithrucci.github.io/peachbeach-renewal/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Peach Beach 사이트 새 창으로 열기"
+                    ><img
+                      src="img/works/p2_1.png"
+                      alt="Peach Beach 프로젝트 대표 화면"
+                      width="1969"
+                      height="936"
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="worksVisualArrow" aria-hidden="true"
+                      >↗</span
+                    ></a
+                  >
+                </div>
+                <div class="worksProjectCopy">
+                  <div class="worksProjectEyebrow">
+                    <span>02 - 02</span><span>풀빌라 웹사이트 리뉴얼</span>
+                  </div>
+                  <h4>Peach Beach</h4>
+                  <p class="worksProjectSummary">
+                    복숭아빛 해안의 감성을 살리면서 예약 흐름과 반응형
+                    인터페이스를 개선한 리뉴얼 프로젝트입니다.
+                  </p>
+                  <ul class="worksProjectTags" aria-label="사용 기술 및 도구">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>jQuery</li>
+                    <li>GSAP</li>
+                  </ul>
+                  <details class="worksProjectDetails">
+                    <summary>
+                      PROJECT DETAILS <span aria-hidden="true">+</span>
+                    </summary>
+                    <p>
+                      복숭아빛 해안을 모티브로 한 풀빌라 사이트 리뉴얼
+                      프로젝트입니다. 사용자 경험을 중심으로 직관적인 예약
+                      흐름과 감성적인 비주얼을 강화하여 브랜드의 아이덴티티를
+                      디지털 공간에 효과적으로 구현했습니다.
+                    </p>
+                  </details>
+                  <div class="worksProjectActions">
+                    <a
+                      class="worksAction"
+                      href="https://hithrucci.github.io/peachbeach-renewal/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >VIEW PROJECT <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article class="worksProject" id="work-kodak">
+                <div class="worksProjectMedia">
+                  <a
+                    class="worksProjectVisual"
+                    href="https://hithrucci.github.io/kodak-apparel-clone/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="KODAK Apparel 사이트 새 창으로 열기"
+                    ><img
+                      src="img/works/p3site.png"
+                      alt="KODAK Apparel 프로젝트 대표 화면"
+                      width="1000"
+                      height="1000"
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="worksVisualArrow" aria-hidden="true"
+                      >↗</span
+                    ></a
+                  >
+                </div>
+                <div class="worksProjectCopy">
+                  <div class="worksProjectEyebrow">
+                    <span>02 / 03</span
+                    ><span>브랜드 공식 사이트 클론 코딩</span>
+                  </div>
+                  <h4>KODAK Apparel</h4>
+                  <p class="worksProjectSummary">
+                    KODAK Apparel 공식 웹사이트의 비주얼과 레이아웃을 구현한
+                    클론 코딩 프로젝트입니다.
+                  </p>
+                  <ul class="worksProjectTags" aria-label="사용 기술 및 도구">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>jQuery</li>
+                    <li>GSAP</li>
+                  </ul>
+                  <details class="worksProjectDetails">
+                    <summary>
+                      PROJECT DETAILS <span aria-hidden="true">+</span>
+                    </summary>
+                    <p>
+                      KODAK Apparel 공식 웹사이트를 클론 코딩하여 브랜드의
+                      감성과 비주얼 중심 레이아웃을 재현한 프로젝트입니다.
+                    </p>
+                  </details>
+                  <div class="worksProjectActions">
+                    <a
+                      class="worksAction"
+                      href="https://hithrucci.github.io/kodak-apparel-clone/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >VIEW PROJECT <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+          <!-- WORKS / TEAM -->
+          <section
+            class="worksChapter worksChapter--team"
+            id="works-team"
+            aria-labelledby="works-team-title"
+          >
+            <div class="worksChapterHeading">
+              <span class="worksChapterNumber" aria-hidden="true"
+                >03<svg
+                  class="worksNumberTrace"
+                  viewBox="0 -170 1532 950"
+                  preserveAspectRatio="xMinYMid meet"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <g transform="translate(0 701) scale(1 -1)">
+                    <path
+                      class="worksNumberStroke"
+                      transform="translate(0 0)"
+                      d="M42 284Q42 381 65.5 458.5Q89 536 133.5 590.0Q178 644 242.5 672.5Q307 701 390 701Q471 701 535.5 672.5Q600 644 645.0 590.0Q690 536 714.0 458.5Q738 381 738 284Q738 186 715.5 108.5Q693 31 648.5 -23.0Q604 -77 539.0 -106.0Q474 -135 390 -135Q307 -135 242.5 -106.0Q178 -77 133.5 -23.0Q89 31 65.5 108.5Q42 186 42 284ZM250 284Q250 217 261.5 170.0Q273 123 292.5 93.5Q312 64 337.0 50.5Q362 37 390 37Q419 37 444.5 50.5Q470 64 489.5 93.5Q509 123 520.0 170.0Q531 217 531 284Q531 350 520.0 397.0Q509 444 489.5 473.0Q470 502 444.5 515.5Q419 529 390 529Q362 529 337.0 515.5Q312 502 292.5 473.0Q273 444 261.5 397.0Q250 350 250 284Z"
+                    />
+                    <path
+                      class="worksNumberStroke"
+                      transform="translate(788 0)"
+                      d="M55 511Q71 557 102.0 592.5Q133 628 174.5 652.0Q216 676 263.5 688.5Q311 701 360 701Q423 701 480.0 683.5Q537 666 579.5 634.0Q622 602 647.0 557.5Q672 513 672 459Q672 432 665.0 406.0Q658 380 643.5 357.5Q629 335 607.0 318.5Q585 302 555 294Q585 287 610.0 271.5Q635 256 654.0 233.5Q673 211 683.5 182.5Q694 154 694 122Q694 60 667.0 12.0Q640 -36 594.5 -68.5Q549 -101 488.0 -118.0Q427 -135 359 -135Q312 -135 263.5 -125.0Q215 -115 171.5 -93.0Q128 -71 92.5 -36.0Q57 -1 38 49L212 129Q227 84 266.5 60.5Q306 37 355 37Q379 37 402.0 41.5Q425 46 444.0 56.0Q463 66 474.5 82.0Q486 98 486 121Q486 148 473.0 165.5Q460 183 440.0 193.5Q420 204 394.5 208.0Q369 212 345 212H264V364H345Q365 364 386.0 367.5Q407 371 424.5 380.5Q442 390 453.0 406.0Q464 422 464 447Q464 468 454.5 483.5Q445 499 429.0 509.0Q413 519 392.5 524.0Q372 529 351 529Q309 529 274.0 504.0Q239 479 221 436Z"
+                    />
+                  </g></svg
+              ></span>
+              <div class="worksChapterIdentity">
+                <h3 id="works-team-title">TEAM PROJECT</h3>
+                <p>
+                  기획부터 구현, GitHub 기반 협업까지 경험한 팀 프로젝트입니다.
+                </p>
+              </div>
+            </div>
+            <div class="worksProjectsGrid">
+              <article
+                class="worksProject worksProject--wide"
+                id="work-referry"
+              >
+                <div class="worksProjectMedia">
+                  <a
+                    class="worksProjectVisual"
+                    href="https://hithrucci.github.io/re-ferry/"
+                    target="_blank"
+                    data-works-view-mirror
+                    aria-label="Re-ferry 프로젝트 열기"
+                    rel="noopener noreferrer"
+                    ><img
+                      src="img/works/referry_lap.png"
+                      alt="Re-ferry 프로젝트 대표 화면"
+                      width="1420"
+                      height="820"
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="worksVisualArrow" aria-hidden="true"
+                      >↗</span
+                    ></a
+                  >
+                </div>
+                <div class="worksProjectCopy">
+                  <div class="worksProjectEyebrow">
+                    <span>03 - 01</span
+                    ><span>Old Ferry Donut 웹사이트 리디자인</span>
+                  </div>
+                  <h4>Re-ferry</h4>
+                  <p class="worksProjectSummary">
+                    메인 페이지 구조 설계와 스크롤 인터랙션 구현을 담당하고,
+                    GitHub 브랜치 기반 협업을 진행했습니다.
+                  </p>
+                  <ul class="worksProjectTags" aria-label="사용 기술 및 도구">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>jQuery</li>
+                    <li>GSAP</li>
+                    <li>GitHub</li>
+                    <li>Figma</li>
+                  </ul>
+                  <details class="worksProjectDetails">
+                    <summary>
+                      PROJECT DETAILS <span aria-hidden="true">+</span>
+                    </summary>
+                    <p>
+                      도넛 브랜드 old ferry donut의 웹사이트를 리디자인한 팀
+                      프로젝트로, 메인 페이지 구조 설계와 인터랙션 구현을
+                      담당했습니다. GSAP과 jQuery를 활용해 자연스러운 스크롤
+                      애니메이션을 적용했고, 반응형 레이아웃으로 다양한
+                      해상도에서 안정적인 UI를 구현했습니다. 특히 GitHub에서
+                      브랜치를 나누어 개발·리뷰·병합하는 전체 협업 플로우를
+                      실제로 경험하며, 팀원 간 코드 충돌 관리와 버전 컨트롤
+                      역량을 확실히 강화한 프로젝트입니다.
+                    </p>
+                  </details>
+                  <div class="worksProjectActions">
+                    <a
+                      class="worksAction"
+                      href="https://hithrucci.github.io/re-ferry/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >VIEW PROJECT <span aria-hidden="true">↗</span></a
+                    ><a
+                      class="worksAction worksAction--quiet"
+                      href="referry-planning.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PLANNING <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <div class="worksExit" aria-hidden="true">
+          <svg
+            viewBox="0 0 1440 240"
+            preserveAspectRatio="none"
+            focusable="false"
+          >
+            <path
+              d="M0 0 H1440 V30 C1150 151 944 224 720 224 C496 224 290 151 0 30 Z"
+            />
+          </svg>
+        </div>
+      </section>
+      <!-- CONTACT -->
+      <section
+        aria-labelledby="contactTitle"
+        class="contactSection"
+        id="contact"
+      >
+        <div class="contactRainbow" aria-hidden="true">
+          <svg
+            viewBox="0 0 1050 800"
+            preserveAspectRatio="xMidYMid meet"
+            focusable="false"
+          >
+            <defs>
+              <filter
+                id="contactQuarterBloom"
+                x="-60%"
+                y="-60%"
+                width="220%"
+                height="220%"
+              >
+                <feGaussianBlur stdDeviation="30" />
+              </filter>
+              <filter
+                id="contactQuarterDiffuse"
+                x="-30%"
+                y="-30%"
+                width="160%"
+                height="160%"
+              >
+                <feGaussianBlur stdDeviation="20" />
+              </filter>
+            </defs>
+
+            <g
+              class="contactRainbowBloom"
+              fill="none"
+              stroke-linecap="round"
+              filter="url(#contactQuarterBloom)"
+            >
+              <path
+                d="M 110 875 C 180 564 411 370 711 326 C 879 302 1055 337 1233 393"
+                stroke="#f2a8ce"
+                stroke-width="210"
+              />
+              <path
+                d="M 204 912 C 263 641 455 433 753 385 C 928 360 1089 400 1271 464"
+                stroke="#b9ccf0"
+                stroke-width="190"
+              />
+            </g>
+            <g
+              class="contactRainbowBody"
+              fill="none"
+              stroke-width="53"
+              stroke-linecap="round"
+              filter="url(#contactQuarterDiffuse)"
+            >
+              <path
+                d="M 111 878 C 182 565 414 369 714 329 C 881 304 1056 337 1235 392"
+                stroke="#eeb0d4"
+              />
+              <path
+                d="M 131 887 C 201 581 432 385 731 346 C 896 323 1072 359 1253 413"
+                stroke="#f7b9c5"
+              />
+              <path
+                d="M 151 895 C 220 599 450 402 747 363 C 911 343 1086 378 1269 432"
+                stroke="#fbe0b7"
+              />
+              <path
+                d="M 171 903 C 240 616 468 421 764 382 C 927 363 1102 397 1286 452"
+                stroke="#d5e8d0"
+              />
+              <path
+                d="M 192 911 C 258 635 484 438 780 400 C 943 381 1119 417 1303 472"
+                stroke="#b4dcf0"
+              />
+              <path
+                d="M 212 919 C 277 652 500 456 797 419 C 960 401 1134 437 1322 492"
+                stroke="#cbbdea"
+              />
+            </g>
+          </svg>
+        </div>
+
+        <div class="contactClouds" aria-hidden="true">
+          <img
+            src="img/contact-clouds.png"
+            alt=""
+            width="1800"
+            height="351"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+        <div class="inner">
+          <div class="sectionTitle">
+            <h2 id="contactTitle">CONTACT</h2>
+          </div>
+          <div class="content contactLayout">
+            <div class="contactCard glassOrbitCard">
+              <svg
+                class="glassCardOrbit glassCardOrbit--top"
+                viewBox="0 0 300 180"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  class="cardOrbitEmphasis"
+                  d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"
+                />
+                <circle class="cardOrbitDot" cx="85" cy="64" r="2.5" />
+                <path
+                  class="cardOrbitFine"
+                  d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"
+                />
+                <path
+                  class="cardOrbitDotted"
+                  d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"
+                />
+              </svg>
+              <svg
+                class="glassCardOrbit glassCardOrbit--bottom"
+                viewBox="0 0 320 230"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  class="cardOrbitEmphasis"
+                  d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"
+                />
+                <circle class="cardOrbitDot" cx="237" cy="139" r="2.5" />
+                <path
+                  class="cardOrbitFine"
+                  d="M 58 251 C 132 183 212 131 354 83"
+                />
+                <path
+                  class="cardOrbitDotted"
+                  d="M 7 248 C 99 151 221 98 355 41"
+                />
+              </svg>
+              <div class="contactCardHead">
+                <h3>Get in Touch</h3>
+                <p>
+                  포트폴리오를 끝까지 봐주셔서 감사합니다.<br />
+                  궁금한 점이나 제안, 함께할 기회가 있다면 언제든 편하게 메시지
+                  남겨주세요.<br />
+                  확인 후 성실히 답변드리겠습니다.
+                </p>
+              </div>
+              <form
+                class="contactForm"
+                action="https://formspree.io/f/mlgvozok"
+                method="POST"
+              >
+                <fieldset>
+                  <legend>SEND ME A MESSAGE</legend>
+                  <div class="contactFormField">
+                    <label for="contactName">Name</label>
+                    <input
+                      type="text"
+                      id="contactName"
+                      name="name"
+                      autocomplete="name"
+                      placeholder="이름을 입력해 주세요"
+                      required
+                      maxlength="100"
+                    />
+                  </div>
+                  <div class="contactFormField">
+                    <label for="contactEmail">Email</label>
+                    <input
+                      type="email"
+                      id="contactEmail"
+                      name="email"
+                      autocomplete="email"
+                      placeholder="답변받을 이메일 주소"
+                      required
+                      maxlength="254"
+                    />
+                  </div>
+                  <div class="contactFormField">
+                    <label for="contactMessage">Message</label>
+                    <textarea
+                      id="contactMessage"
+                      name="message"
+                      rows="5"
+                      placeholder="메시지를 남겨 주세요"
+                      required
+                      maxlength="5000"
+                    ></textarea>
+                  </div>
+                  <button class="contactSubmit" type="submit">
+                    SUBMIT <span aria-hidden="true">↗</span>
+                  </button>
+                  <p
+                    class="contactFormStatus"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </fieldset>
+              </form>
+            </div>
+            <div class="contactOutro" aria-label="Thank you. I'm ready.">
+              <span class="contactThanks" aria-hidden="true">THANK YOU</span>
+              <div class="contactReady" aria-hidden="true">
+                <span>I'm</span><strong>READY.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button
+      class="backToTop"
+      type="button"
+      aria-label="페이지 맨 위로 이동"
+      title="Back to top"
+    >
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle
+          class="backToTopOrbit backToTopOrbit--outer"
+          cx="32"
+          cy="32"
+          r="25"
+        />
+        <circle
+          class="backToTopOrbit backToTopOrbit--inner"
+          cx="32"
+          cy="32"
+          r="20"
+        />
+        <g class="backToTopSatellite"><circle cx="32" cy="7" r="2.35" /></g>
+        <path class="backToTopArrow" d="M32 45V21M22.5 30.5 32 21l9.5 9.5" />
+      </svg>
+    </button>
+    <!-- FOOTER -->
+    9
+    <footer class="siteFooter">
+      <div class="inner">
+        <span>© 2026 JO JAESANG PORTFOLIO</span>
+      </div>
+    </footer>
+  </body>
+</html>
