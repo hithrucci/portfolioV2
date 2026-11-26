@@ -20,8 +20,10 @@
 }
 html {
   scroll-behavior: auto;
+  overflow-x: clip;
 }
 body {
+  overflow-x: clip;
   margin: 0;
   
   background: #b8d6ea;
